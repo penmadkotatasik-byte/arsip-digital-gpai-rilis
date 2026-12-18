@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/erdejaya/public_html/
+    - /bin/cp -R index.html favicon.png logo-kemenag.png assets $DEPLOYPATH
