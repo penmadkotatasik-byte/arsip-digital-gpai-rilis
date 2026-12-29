@@ -2,4 +2,4 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/paikotat/public_html/
-    - /bin/cp -R index.html favicon.png logo-kemenag.png assets $DEPLOYPATH
+    - /bin/cp -R index.html favicon.png logo-kemenag.png assets tessdata $DEPLOYPATH
